@@ -5,15 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Dom Weselny w Zieleniewie koło Kołobrzegu - sala na wesele i imprezy okolicznościowe dla nawet 200 gości.">
     <meta name="theme-color" content="#17352c">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data:; frame-src https://www.google.com https://www.youtube-nocookie.com; connect-src 'self'">
     <title>Sala Weselna w Zieleniewie - Dom Weselny pod Kołobrzegiem</title>
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="preload" as="image" href="assets/IMG_9174.webp" fetchpriority="high">
+    <link href="assets/vendor/bootstrap.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
     <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Główna nawigacja">
       <div class="container">
         <a class="navbar-brand" href="#start" aria-label="Strona główna">
@@ -36,7 +38,7 @@
     </nav>
 
     <header id="start" class="hero">
-      <img src="assets/IMG_9174.webp" alt="Altana i ogród przy domu weselnym w Zieleniewie" fetchpriority="high">
+      <img src="assets/IMG_9174.webp" width="1206" height="2622" alt="Altana i ogród przy domu weselnym w Zieleniewie" fetchpriority="high">
       <div class="hero-overlay"></div>
       <div class="container hero-content">
         <div class="hero-copy">
@@ -55,7 +57,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main">
       <section class="quick-facts" aria-label="Najważniejsze informacje">
         <div class="container">
           <div class="facts-grid">
@@ -79,7 +81,7 @@
             </div>
             <div class="col-lg-6">
               <div class="image-feature">
-                <img src="assets/IMG_9107.webp" alt="Przestronna sala weselna podczas dekoracji" loading="lazy">
+                <img src="assets/IMG_9107.webp" width="1206" height="2622" alt="Przestronna sala weselna podczas dekoracji" loading="lazy">
                 <div class="feature-note">
                   <strong>60-200</strong>
                   <span>gości</span>
@@ -112,19 +114,19 @@
           </div>
           <div class="gallery" aria-label="Galeria zdjęć">
             <button class="gallery-item gallery-wide" type="button" data-image="assets/IMG_9106.webp" aria-label="Zobacz większe zdjęcie: przyjęcie weselne">
-              <img src="assets/IMG_9106.webp" alt="Elegancko nakryty stół weselny" loading="lazy">
+              <img src="assets/IMG_9106.webp" width="1206" height="2622" alt="Elegancko nakryty stół weselny" loading="lazy">
             </button>
             <button class="gallery-item" type="button" data-image="assets/IMG_9108.webp" aria-label="Zobacz większe zdjęcie: cukierki">
-              <img src="assets/IMG_9108.webp" alt="Weselny stół z cukierkami i ciastami" loading="lazy">
+              <img src="assets/IMG_9108.webp" width="1206" height="2622" alt="Weselny stół z cukierkami i ciastami" loading="lazy">
             </button>
             <button class="gallery-item" type="button" data-image="assets/IMG_9171.webp" aria-label="Zobacz większe zdjęcie: sala">
-              <img src="assets/IMG_9171.webp" alt="Długa, elegancko udekorowana sala weselna" loading="lazy">
+              <img src="assets/IMG_9171.webp" width="1206" height="2622" alt="Długa, elegancko udekorowana sala weselna" loading="lazy">
             </button>
             <button class="gallery-item" type="button" data-image="assets/IMG_9172.webp" aria-label="Zobacz większe zdjęcie: słodki kącik">
-              <img src="assets/IMG_9172.webp" alt="Słodki kącik na przyjęciu weselnym" loading="lazy">
+              <img src="assets/IMG_9172.webp" width="1206" height="2622" alt="Słodki kącik na przyjęciu weselnym" loading="lazy">
             </button>
             <button class="gallery-item" type="button" data-image="assets/IMG_9173.webp" aria-label="Zobacz większe zdjęcie: dekoracje">
-              <img src="assets/IMG_9173.webp" alt="Kolorowe dekoracje słodkiego stołu" loading="lazy">
+              <img src="assets/IMG_9173.webp" width="1206" height="2622" alt="Kolorowe dekoracje słodkiego stołu" loading="lazy">
             </button>
           </div>
         </div>
@@ -227,13 +229,13 @@
             <div class="col-lg-4"><p class="section-kicker">Najczęściej pytane</p><h2 class="section-title">Poznajmy się</h2></div>
             <div class="col-lg-8">
               <div class="accordion" id="faq">
-                <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true">Jakie imprezy organizujemy?</button></h3><div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">Organizujemy wesela z poprawinami, chrzciny, komunie, rocznice, urodziny, imieniny, bale sylwestrowe, imprezy firmowe i eventy biznesowe.</div></div></div>
-                <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Ile osób zmieści się w sali?</button></h3><div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Maksymalna liczba gości wynosi 200 osób. Minimalna liczba zależnie od wariantu wynosi 60-70 osób.</div></div></div>
-                <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">Czy odbywa się jedno wydarzenie naraz?</button></h3><div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Tak. W jednym terminie organizujemy zawsze tylko jedno wesele lub jedną imprezę okolicznościową.</div></div></div>
-                <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">Jakie stoły i sale są dostępne?</button></h3><div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Goście jedzą i bawią się w jednej dużej, przestronnej sali przy stołach prostokątnych. Obiekt ma klimatyzację i wygodny parking.</div></div></div>
-                <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">Czy organizujecie wesele w plenerze?</button></h3><div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Wesele w plenerze nie jest oferowane, natomiast ślub w plenerze jest możliwy w ogrodzie i przy stylowej altanie.</div></div></div>
-                <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">Czy są menu specjalne i do której godziny trwa wesele?</button></h3><div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Standardowo przyjęcie trwa do 4 rano. Oferujemy dania wegetariańskie, wegańskie i bezglutenowe. Zazwyczaj dostępne jest jedno menu dostosowane do grupy.</div></div></div>
-                <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">Czy obiekt ma sejf i noclegi?</button></h3><div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Niestety nie ma sejfu. Prezenty można schować w magazynku zamykanym na klucz. Na miejscu jest 5 pokoi noclegowych; dostępność uzależniona jest od sezonu.</div></div></div>
+                <div class="accordion-item"><h3 class="accordion-header" id="faq1-heading"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">Jakie imprezy organizujemy?</button></h3><div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faq" role="region" aria-labelledby="faq1-heading"><div class="accordion-body">Organizujemy wesela z poprawinami, chrzciny, komunie, rocznice, urodziny, imieniny, bale sylwestrowe, imprezy firmowe i eventy biznesowe.</div></div></div>
+                <div class="accordion-item"><h3 class="accordion-header" id="faq2-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Ile osób zmieści się w sali?</button></h3><div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq" role="region" aria-labelledby="faq2-heading"><div class="accordion-body">Maksymalna liczba gości wynosi 200 osób. Minimalna liczba zależnie od wariantu wynosi 60-70 osób.</div></div></div>
+                <div class="accordion-item"><h3 class="accordion-header" id="faq3-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">Czy odbywa się jedno wydarzenie naraz?</button></h3><div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faq" role="region" aria-labelledby="faq3-heading"><div class="accordion-body">Tak. W jednym terminie organizujemy zawsze tylko jedno wesele lub jedną imprezę okolicznościową.</div></div></div>
+                <div class="accordion-item"><h3 class="accordion-header" id="faq4-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">Jakie stoły i sale są dostępne?</button></h3><div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faq" role="region" aria-labelledby="faq4-heading"><div class="accordion-body">Goście jedzą i bawią się w jednej dużej, przestronnej sali przy stołach prostokątnych. Obiekt ma klimatyzację i wygodny parking.</div></div></div>
+                <div class="accordion-item"><h3 class="accordion-header" id="faq5-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">Czy organizujecie wesele w plenerze?</button></h3><div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faq" role="region" aria-labelledby="faq5-heading"><div class="accordion-body">Wesele w plenerze nie jest oferowane, natomiast ślub w plenerze jest możliwy w ogrodzie i przy stylowej altanie.</div></div></div>
+                <div class="accordion-item"><h3 class="accordion-header" id="faq6-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">Czy są menu specjalne i do której godziny trwa wesele?</button></h3><div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faq" role="region" aria-labelledby="faq6-heading"><div class="accordion-body">Standardowo przyjęcie trwa do 4 rano. Oferujemy dania wegetariańskie, wegańskie i bezglutenowe. Zazwyczaj dostępne jest jedno menu dostosowane do grupy.</div></div></div>
+                <div class="accordion-item"><h3 class="accordion-header" id="faq7-heading"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7" aria-expanded="false" aria-controls="faq7">Czy obiekt ma sejf i noclegi?</button></h3><div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faq" role="region" aria-labelledby="faq7-heading"><div class="accordion-body">Niestety nie ma sejfu. Prezenty można schować w magazynku zamykanym na klucz. Na miejscu jest 5 pokoi noclegowych; dostępność uzależniona jest od sezonu.</div></div></div>
               </div>
             </div>
           </div>
@@ -266,11 +268,11 @@
 
     <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true" aria-label="Podgląd zdjęcia">
       <div class="modal-dialog modal-dialog-centered modal-xl">
-        <div class="modal-content"><button type="button" class="btn-close modal-close" data-bs-dismiss="modal" aria-label="Zamknij"></button><img id="modalImage" src="" alt="Podgląd zdjęcia z galerii"></div>
+        <div class="modal-content"><button type="button" class="btn-close modal-close" data-bs-dismiss="modal" aria-label="Zamknij"></button><img id="modalImage" width="1206" height="2622" alt="Podgląd zdjęcia z galerii"></div>
       </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="assets/vendor/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

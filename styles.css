@@ -125,7 +125,10 @@ address, .footer a { overflow-wrap: anywhere; }
 .footer p { color: rgba(255,255,255,.58); margin-top: 12px; }
 .footer h3 { text-transform: uppercase; letter-spacing: .12em; font-size: .68rem; color: #d2b48a; margin-bottom: 16px; }
 .footer-main div:last-child a, .footer-main div:nth-child(2) a { display: block; color: rgba(255,255,255,.78); text-decoration: none; margin: 8px 0; }
-.footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding-top: 20px; display: flex; justify-content: space-between; color: rgba(255,255,255,.45); font-size: .68rem; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding-top: 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: center; color: rgba(255,255,255,.45); font-size: .68rem; }
+.footer-bottom span:nth-child(2) { text-align: center; }
+.footer-bottom span:nth-child(3) { text-align: right; }
+.footer-bottom strong { color: rgba(255,255,255,.72); letter-spacing: .08em; }
 .mobile-call { display: none; }
 .modal-content { position: relative; border-radius: 0; }
 .modal-close { position: absolute; right: 12px; top: 12px; z-index: 2; background-color: #fff; border-radius: 50%; padding: 12px; }
@@ -181,7 +184,8 @@ address, .footer a { overflow-wrap: anywhere; }
   .booking-strip h2 { font-size: 2.2rem; }
   .footer { padding-bottom: 78px; }
   .footer-main { grid-template-columns: 1fr; }
-  .footer-bottom { flex-direction: column; gap: 8px; }
+  .footer-bottom { grid-template-columns: 1fr; gap: 8px; }
+  .footer-bottom span:nth-child(2), .footer-bottom span:nth-child(3) { text-align: left; }
   .mobile-call { position: fixed; z-index: 1030; left: 12px; right: 12px; bottom: 12px; display: block; text-align: center; border-radius: 3px; background: var(--green); color: #fff; text-decoration: none; font-weight: 800; padding: 13px; box-shadow: 0 8px 30px rgba(0,0,0,.24); }
 }
 

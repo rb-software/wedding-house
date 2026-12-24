@@ -30,25 +30,13 @@ address, .footer a { overflow-wrap: anywhere; }
 .hero { height: min(760px, 82vh); min-height: 600px; position: relative; margin-top: 76px; color: #fff; overflow: hidden; }
 .hero > img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
 .hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,30,24,.78) 0%, rgba(11,30,24,.42) 52%, rgba(11,30,24,.12) 100%); }
-.hero-content { position: relative; z-index: 2; height: 100%; display: flex; align-items: center; }
+.hero-content { position: relative; z-index: 2; height: 100%; display: flex; align-items: flex-end; padding-bottom: 82px; }
 .hero-copy { max-width: 680px; }
 .eyebrow, .section-kicker { text-transform: uppercase; letter-spacing: .19em; font-size: .72rem; font-weight: 800; color: var(--gold); }
-.hero h1 { font-family: "Cormorant Garamond", serif; font-size: clamp(3.7rem, 7vw, 6.7rem); line-height: .82; letter-spacing: -.035em; margin: 1.2rem 0 1.5rem; }
+.hero h1 { font-family: "Cormorant Garamond", serif; font-size: clamp(3.7rem, 6vw, 5.8rem); line-height: .82; letter-spacing: -.035em; margin: 1.2rem 0 1.5rem; }
 .hero-lead { max-width: 560px; font-size: 1.08rem; line-height: 1.7; }
 .hero-actions { display: flex; gap: .75rem; margin-top: 2rem; }
 .hero-actions .btn { border-radius: 2px; padding: .85rem 1.35rem; font-weight: 800; }
-.price-pill { position: absolute; right: 12px; bottom: 32px; width: 168px; height: 168px; border-radius: 50%; background: var(--gold); color: #fff; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(-4deg); box-shadow: 0 15px 40px rgba(0,0,0,.18); }
-.price-pill span { font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; }
-.price-pill strong { font-family: "Cormorant Garamond", serif; font-size: 2.05rem; line-height: 1; margin-top: .35rem; }
-.price-pill small { font-family: "Manrope", sans-serif; font-size: .65rem; }
-
-.quick-facts { background: var(--green); color: #fff; }
-.facts-grid { display: grid; grid-template-columns: repeat(4,1fr); }
-.facts-grid div { min-height: 130px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; border-right: 1px solid rgba(255,255,255,.14); }
-.facts-grid div:last-child { border: 0; }
-.facts-grid span:last-child { color: rgba(255,255,255,.75); font-size: .78rem; margin-top: .2rem; }
-.fact-number { font-family: "Cormorant Garamond", serif; font-size: 2.8rem; line-height: 1; }
-
 .section { padding: 110px 0; }
 .section-tint { background: var(--cream); }
 .section-dark { background: var(--green); }
@@ -139,9 +127,6 @@ address, .footer a { overflow-wrap: anywhere; }
   .nav-link { padding: .7rem 0; }
   .nav-call { margin: .5rem 0 0; text-align: center; }
   .hero { margin-top: 68px; min-height: 560px; }
-  .facts-grid { grid-template-columns: repeat(2,1fr); }
-  .facts-grid div:nth-child(2) { border-right: 0; }
-  .facts-grid div { border-bottom: 1px solid rgba(255,255,255,.14); }
   .features-grid { grid-template-columns: repeat(2,1fr); }
   .gallery { grid-template-columns: 1fr 1fr; grid-auto-rows: 230px; }
   .gallery-wide { grid-row: span 1; }
@@ -153,20 +138,20 @@ address, .footer a { overflow-wrap: anywhere; }
 
 @media (max-width: 767px) {
   html { scroll-padding-top: 68px; }
-  .hero { height: 620px; min-height: 620px; }
-  .hero > img { object-position: 62% center; }
-  .hero-overlay { background: linear-gradient(90deg, rgba(11,30,24,.82), rgba(11,30,24,.38)); }
-  .hero-content { align-items: flex-end; padding-bottom: 64px; }
-  .hero h1 { font-size: clamp(3.1rem, 15vw, 4.6rem); }
-  .hero-lead { font-size: .95rem; }
-  .hero-actions { flex-direction: column; max-width: 210px; }
-  .hero-actions .btn { font-size: .88rem; }
-  .price-pill { width: 116px; height: 116px; right: 16px; bottom: 24px; }
-  .price-pill strong { font-size: 1.45rem; }
+  .hero { height: auto; min-height: 0; display: flex; flex-direction: column; background: var(--cream); overflow: visible; }
+  .hero > img { position: relative; display: block; width: 100%; height: clamp(220px, 58vw, 380px); object-fit: cover; object-position: center center; }
+  .hero-overlay { inset: 0 0 auto; height: clamp(220px, 58vw, 380px); background: linear-gradient(180deg, rgba(11,30,24,.03), rgba(11,30,24,.16)); }
+  .hero-content { position: relative; left: auto; right: auto; bottom: auto; height: auto; min-height: 0; padding: 28px 24px 24px; align-items: flex-start; background: var(--cream); color: var(--ink); }
+  .hero-copy { max-width: 520px; }
+  .eyebrow { color: #82603a; font-size: .62rem; margin: 0 0 8px; }
+  .hero h1 { font-size: clamp(2.6rem, 10vw, 4.2rem); line-height: .88; color: var(--green); margin: 0 0 10px; }
+  .hero-lead { max-width: 500px; color: #526159; font-size: .88rem; line-height: 1.55; margin: 0; }
+  .hero-actions { flex-direction: row; max-width: none; gap: 8px; margin-top: 16px; }
+  .hero-actions .btn { font-size: .78rem; padding: .72rem .75rem; }
+  .hero-actions .btn-light { background: var(--green); border-color: var(--green); color: #fff; }
+  .hero-actions .btn-outline-light { color: var(--green); border-color: var(--green); }
   .section { padding: 76px 0; }
   .section-title { font-size: 3.2rem; }
-  .facts-grid div { min-height: 105px; }
-  .fact-number { font-size: 2.2rem; }
   .image-feature img { height: 430px; }
   .feature-note { right: 14px; bottom: -36px; width: 120px; height: 120px; }
   .features-grid { grid-template-columns: 1fr; }
@@ -190,7 +175,6 @@ address, .footer a { overflow-wrap: anywhere; }
 }
 
 @media (max-width: 575px) {
-  .price-pill { display: none; }
   .hero h1 { font-size: clamp(2.75rem, 13vw, 3.8rem); }
   .section-title { font-size: clamp(2.55rem, 12vw, 3.2rem); }
   .hero-copy { max-width: 300px; }
